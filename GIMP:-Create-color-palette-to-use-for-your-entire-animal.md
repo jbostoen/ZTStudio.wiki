@@ -1,10 +1,10 @@
-Based on GIMP 2.18
+Based on GIMP 2.18 and the plugin BIMP 1.17 (previous versions had bugs)
 
 **GIMP**
 
 _Preparation_
 * Create new image
-* Drag and drop all .PNGs of the animal on the new image canvas. After GIMP has added each image as a new layer, you should see the total amount of your .PNGs + 1 (empty layer).
+* Drag and drop all .PNGs of the animal on the new image canvas (or better: do these steps separately for male, female if different than male, young and icons). After GIMP has added each image as a new layer, you should see the total amount of your .PNGs + 1 (empty layer).
 * Hint: you can recover an additional color by removing the empty layer.
 
 _Creating the color palette_
@@ -22,3 +22,4 @@ _Batch process PNGs_
 * be careful to set your Output Folder correctly. You do need to specify it explicitly! (not very intuitive)
 * hit Apply 
 
+**Hint:** set your background color in ZT Studio to the same one you're using in your images to be able to use the 255 (+1 transparent) color as intended!
