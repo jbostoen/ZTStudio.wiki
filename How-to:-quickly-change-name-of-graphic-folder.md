@@ -1,7 +1,9 @@
 Use ZT Studio's powerful batch conversion.
 
 * convert all ZT1 files to PNG files
-* rename the folder (make sure to follow the ZT1 convention: maximum 8 characters [alphanumeric only, no spaces etc] and avoid conflicts)
+* rename the folder
+** make sure to follow the ZT1 convention: maximum 8 characters [alphanumeric only, no spaces etc] 
+** avoid conflicts with official content and custom content by others  
 * convert all PNG files back to ZT1
 
 No messing around with a hex editor, ZT Studio has done the job for you. 
