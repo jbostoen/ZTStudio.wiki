@@ -19,5 +19,6 @@ _Batch process PNGs_
 * We are using a free GIMP plugin called BIMP (Batch Image Manipulation).
 * Add the folder containing only the graphics you're preparing (make sure to check it adds everything within that folder)
 * Add a manipulation (action): _gimp-image-convert-indexed_ , choose CUSTOM_PALETTE and at the bottom specify the name of the color palette you've created/renamed/saved earlier
-* hit Apply
+* be careful to set your Output Folder correctly. You do need to specify it explicitly! (not very intuitive)
+* hit Apply 
 
