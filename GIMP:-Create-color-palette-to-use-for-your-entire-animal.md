@@ -1,0 +1,23 @@
+Based on GIMP 2.18
+
+**GIMP**
+
+_Preparation_
+* Create new image
+* Drag and drop all .PNGs of the animal on the new image canvas. After GIMP has added each image as a new layer, you should see the total amount of your .PNGs + 1 (empty layer).
+* Hint: you can recover an additional color by removing the empty layer.
+
+_Creating the color palette_
+* Go to menu Image -> Mode -> Indexed.
+* A dialog window opens. Choose _Color Palette_ and pick _Generate Optimum Palette_ . Assuming you rendered images with for example Blender or whatever, your background is not transparent, but it's a color (eg flashy green) which you'll want to turn into a transparent color at a later point. If this is the case, simply create a color palette of **256** colors.
+
+_Using the color palette_
+* You should now find a toolwindow named _Palettes_. It should contain something like _Colormap of Image #1 (untitled)_ . 
+* Right click to rename and/or save.
+
+_Batch process PNGs_
+* We are using a free GIMP plugin called BIMP (Batch Image Manipulation).
+* Add the folder containing only the graphics you're preparing (make sure to check it adds everything within that folder)
+* Add a manipulation (action): _gimp-image-convert-indexed_ , choose CUSTOM_PALETTE and at the bottom specify the name of the color palette you've created/renamed/saved earlier
+* hit Apply
+
