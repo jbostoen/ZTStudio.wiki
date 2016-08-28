@@ -7,5 +7,5 @@
 
 ## Topics
 * [Easily change name of graphic folder](https://github.com/jbostoen/ZTStudio/wiki/Easily-change-name-of-graphic-folder)
-* [GIMP: Create color palette to use for your entire animal](https://github.com/jbostoen/ZTStudio/wiki/GIMP:-Create-color-palette-to-use-for-your-entire-animal)
+* [Create a color palette to share with several graphics](https://github.com/jbostoen/ZTStudio/wiki/Create-a-color-palette-to-share-with-several-graphics-(views,-animations))
 
