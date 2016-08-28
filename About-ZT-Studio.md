@@ -30,7 +30,7 @@ ZT Studio is a tool for viewing/manipulating the original Zoo Tycoon game and it
 # History
 There was an official editor for objects and animals called **APE**. It was capable of creating/copying the configuration and graphics of existing animals/objects, so users could create new content. Some users improved APE to support the expansion packs. While APE has its merits, it also had severe shortcomings when it comes to the graphical side. It also generates ZT1 Graphics with a lot of redundant bytes. As for the configuration, the settings of the original animal were copied, but APE made a mess of it.
 
-Next came *MARKHOR**, to deal with a notorious issue: lots of things created in APE, didn't show up in the right position in the ZT1 game. You had to do 'rotation fixing' (moving the graphic up/down/left/right). APE did also not support large graphics and crashed on quite a few objects/animals. Also, the copied configuration is a big mess.
+Next came **MARKHOR**, to deal with a notorious issue: lots of things created in APE, didn't show up in the right position in the ZT1 game. You had to do 'rotation fixing' (moving the graphic up/down/left/right). APE did also not support large graphics and crashed on quite a few objects/animals. Also, the copied configuration is a big mess.
 
 Afterwards, we had **ZOOT**. A Java application (.jar file). A big shoutout to someone I know only by the nickname MadScientist for explaining a lot of the ZT1 Graphic format (but not all of it). ZOOT allowed us to see most formats, but couldn't handle the graphic format with a background frame (such as the Restaurant) nor the shadows (dolphin in Marine Mania).
 
