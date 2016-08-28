@@ -1,4 +1,5 @@
-Based on GIMP 2.18 and the plugin BIMP 1.17 (previous versions had bugs)
+Based on **GIMP 2.18** and the plugin **BIMP 1.17** (previous versions had bugs).
+GIMP is a free commonly used graphic editor, BIMP is a plugin to perform batch operations.
 
 **GIMP**
 
