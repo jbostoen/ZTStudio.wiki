@@ -1,10 +1,10 @@
 This list is a work in progress. Some details are still unknown or should be improved upon. Some information is still in the Word document in the master branch.
 
 
-= Using this information? =
+# Using this information? 
 Please credit MadScientist and myself.
 
-= Definitions =
+# Definitions 
 * **ZT1:** Zoo Tycoon (the original game, but this includes the expansions and official bonus content). Dinosaur Digs (DD) and Marine Mania (MM) are expansions. The game, its expansion packs and nearly all official bonus content [with some exceptions] are known as the Complete Collection (CC). 
 * **ZT1 Graphic:** this file tells the ZT1 game how/where to render pixels. Colors are stored in a separate but required ZT1 Color Palette file, which is usually - but not necessarily - stored in the same directory. A ZT1 graphic consists of at least 1 frame.
 * **ZT1 Color Palette:** has a .pal-extension. Contains the colors used in a ZT1 Graphic.
@@ -12,7 +12,7 @@ Please credit MadScientist and myself.
 * **ZT1 Animation:** this would be all views (individual graphics) making up an animation.
 * **View:** for example an object usually consists of 4 views: NE (North East), NW (North West), SE (South East), SW (South West). An animal has more, an icon has just 1.
 
-= ZT1 Graphic Formats =
+# ZT1 Graphic Formats 
 
 There's a couple of variations on the ZT1 Graphic format. The main differences:
 * **Non-animated. Basic.** Appears as a non-animated object. Example: lamp
@@ -27,10 +27,10 @@ Sometimes these bytes are dropped and it doesn't seem to make a big difference (
 The graphic files have been documented for about 99%. There are only two single mysterious bytes left to decode.
 
 
-= Explanation of the file formats =
+# Explanation of the file formats 
 * see Word document in the master branch
 
-= Limitations =
+# Limitations 
 
 * **Color Palette takes** at most 255 colors + 1 transparent color (= will be invisible in ZT1).
 * A single **ZT1 Graphic** is thus limited to 255 colors + 1 transparent color. This means each view is limited to 255 colors. However, if they don't share their color palette, you can use more than 255 colors among all views.
