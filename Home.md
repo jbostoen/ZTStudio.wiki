@@ -6,6 +6,4 @@
 
 
 ## Topics
-* [Easily change name of graphic folder](https://github.com/jbostoen/ZTStudio/wiki/Easily-change-name-of-graphic-folder)
-* [Create a color palette to share with several graphics](https://github.com/jbostoen/ZTStudio/wiki/Create-a-color-palette-to-share-with-several-graphics-(views,-animations))
-
+* See sidebar (on the right)
