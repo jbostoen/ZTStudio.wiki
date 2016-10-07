@@ -1,9 +1,9 @@
 Some preparations are in order, but you can save yourself quite some time and trouble. 
 
 ### Take care of your file and folder structure
-If you're unfamiliar with the ZT1 structures, take a look at existing objects, animals etc. For animals, you typically have a folder structure like animals/<animal name>/<gender>/<animation name>. The animal name is usually shorted, each part of the path should be 8 characters max. That's why you might see a folder structure like objects/restrant/idle .
+If you're unfamiliar with the ZT1 structures, take a look at existing objects, animals etc. For animals, you typically have a **folder structure** like animals/panda/m/walk . The animal name is usually shorted, each part of the path should be **8 alphanumeric characters max**. That's why you might see a folder structure like objects/restrant/idle .
 
-The file names of your .PNG-files should be like this: <view name>_00xx.PNG . For example: NE_0000.png . A second frame would be named NE_0001.png if you're working with animated objects or with animal animations. The ZT Studio settings allow you to specify whether you want to start numbering from 0 or from 1.
+The **file names** of your .PNG-files should be like this: <view name>_00xx.PNG . For example: **NE_0000.png **. A second frame would be named NE_0001.png if you're working with animated objects or with animal animations. The ZT Studio settings allow you to specify whether you want to start numbering from 0 or from 1.
 
 ### Share a color palette or not?
 This is an optional step, but ZT Studio offers a unique feature. Just like the official animals and objects do, you can share a color palette between each graphic's _animations_ - excluding the graphic's _icons_. It makes things a bit more complex and requires some additional preparation ( see specific page in this Wiki ). 
