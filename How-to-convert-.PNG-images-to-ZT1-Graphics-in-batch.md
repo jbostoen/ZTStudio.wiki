@@ -9,6 +9,7 @@ For people who use 3D software to create animals, they can usually generate .PNG
 
 ### Share a color palette or not?
 This is an optional step, but ZT Studio offers a unique feature. Just like the official animals and objects do, you can share a color palette between each graphic's _animations_ - excluding the graphic's _icons_. It makes things a bit more complex and requires some additional preparation ( see specific page in this Wiki ). 
+ 
 
 **Benefits?**
 * It makes the total size of whatever animal/object/... you're creating, smaller. This is still very interesting for people who are hosting content. It used to matter a lot more in the past when internet connections were still way slower or with lower download limits. 
@@ -21,6 +22,8 @@ This is an optional step, but ZT Studio offers a unique feature. Just like the o
 * You are limited to 255 colors per graphic (colors in icons excluded!). This shouldn't be an issue: Blue Fang never needed separate palettes in this case. 
 
 Check the ZT Studio settings to see if you've enabled this or not.
+
+Let's say you do want a shared color palette. You will need to make sure your color palette is in the right place. Good news, for convenience this can be a .pal-file, a .PNG-file (16x16 pixels = 256 colors, the top left pixel will determine which color should be invisible [background]) or a .GPL-file (GIMP Color Palette, 256 colors,).
 
 ### The actual conversion
 * Start ZT Studio and hit the Batch conversion-button. 
