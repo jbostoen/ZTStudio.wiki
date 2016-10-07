@@ -24,3 +24,5 @@ _Batch process PNGs_
 * hit Apply 
 
 **Hint:** set your background color in ZT Studio to the same one you're using in your images to be able to use the 255 (+1 transparent) color as intended!
+
+Final note: if you are planning to simply use the generated GIMP Color Palette (.GPL) as the actual file / color palette to be used in the batch conversion feature of ZT Studio, you should make sure the background color (e.g. flashy green, the color you DON'T want to see in ZT1) is the first color in this palette!
