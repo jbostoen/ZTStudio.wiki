@@ -1,13 +1,13 @@
 Use ZT Studio's powerful batch conversion.
 
 
-### Convert all ZT1 files to PNG files
+**1. Convert all ZT1 files to PNG files**
 
-### Rename the folder
+**2. Rename the folder**
 * Follow the ZT1 convention: maximum 8 characters [alphanumeric only, no spaces etc]. 
 * Avoid conflicts with official content and custom content by others  
 
-### Convert all PNG files back to ZT1
+**3. Convert all PNG files back to ZT1**
 * do make sure to auto-generate the .ani-files
 
 
