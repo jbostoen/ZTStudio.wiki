@@ -1,0 +1,1 @@
+The shared palette feature is not available in builds before October 2016.
