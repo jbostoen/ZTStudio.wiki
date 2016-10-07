@@ -1,4 +1,6 @@
-Some preparations are in order, but you can save yourself quite some time and trouble. 
+Some preparations are in order, but you can save yourself quite some time and trouble. The batch conversion is optimized for a workflow. 
+
+For people who use 3D software to create animals, they can usually generate .PNG images in batch straight from their 3D model with a specific file name pattern.
 
 ### Take care of your file and folder structure
 * If you're unfamiliar with the ZT1 structures, take a look at existing objects, animals etc. For animals, you typically have a **folder structure** like animals/panda/m/walk . The animal name is usually shorted, each part of the path should be **8 alphanumeric characters max**. That's why you might see a folder structure like objects/restrant/idle .
@@ -15,7 +17,7 @@ This is an optional step, but ZT Studio offers a unique feature. Just like the o
 * Most importantly: recoloring is easier, you can simply change this one color palette and you've updated all this graphic's animations at once.
 
 **Downsides?**
-* Needs specific preparation
+* Needs specific preparation ( see specific page in this Wiki )
 * You are limited to 255 colors per graphic (colors in icons excluded!). This shouldn't be an issue: Blue Fang never needed separate palettes in this case. 
 
 Check the ZT Studio settings to see if you've enabled this or not.
