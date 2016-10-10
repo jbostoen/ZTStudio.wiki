@@ -40,3 +40,11 @@ To check:
 * there's probably a limit (255?) of the number of drawing instructions in a pixel row.
 * there's definitely an image dimension (height/width) limit - the Marine Mania showarea has one of the largest in game widths and might be a starting point. 
 * other limits?
+
+
+# Interesting graphics for testing
+* **animals / dolphin's ssurfswi**: Marine Mania's compressed format for shadows. No ZTAF-bytes.
+* **objects / bamboo**: basic. 1 frame. No ZTAF-bytes.
+* **objects / cinema**: Dinosaur Digs. The *used* animation's SW-view comes to 250kb. It's most likely the graphic which contains the largest number of pixels which need to be drawn. (*verification needed*). ZTAF-bytes.
+* **objects / showbuoy**: Marine Mania. Largest width in game, but doesn't require a lot of pixels to be drawn. No ZTAF-bytes. Despite being animated.
+* **objects / restrant**: the original Restaurant. Likely one of the earliest ingame graphics. ZTAF-bytes. The *used* animation contains a background frame, everything else is rendered on top. However, the *idle* animation is also fascinating. It applies the same principle, to no visible use. An empty frame (no width, height, offsets) is rendered on top of the background frame. 
