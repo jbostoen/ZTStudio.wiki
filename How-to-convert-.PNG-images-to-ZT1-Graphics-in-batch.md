@@ -25,6 +25,18 @@ Check the ZT Studio settings to see if you've enabled this or not.
 
 Let's say you do want a shared color palette. You will need to make sure your color palette is in the right place. Good news, for convenience this can be a .pal-file, a .PNG-file (16x16 pixels = 256 colors, the top left pixel will determine which color should be invisible [background]) or a .GPL-file (GIMP Color Palette, 256 colors,).
 
+Before you start the conversion, you'd put the palette in the right folder. The palette should have the name of the folder it's located in.
+
+Examples (you could easily just leave a GIMP Color palette/.gpl instead of a ZT1 Color palette/.pal):
+* animals/redpanda/m/m.pal -> the batch process will use this ZT1 color palette for all male animations (e.g. animations/redpanda/m/eat/NE, NW, SE, SW).
+* animals/redpanda/redpanda.pal -> the batch process will use this ZT1 color palette for all animations (also for female and/or young versions). 
+* if both animals/redpanda/m/m.pal and animals/redpanda/redpanda.pal are available, the male animations will use m.pal; while female and/or young versions would use redpanda.pal 
+
+* objects/myobj/myobj.gpl -> the batch process will use this ZT1 color palette for objects/myobj/idle/NE, NW, SE, SW.
+
+If a folder only contains 1 graphic (such as an icon), the shared palette is ignored. This is done because an icon might include background colors which aren't used anywhere else. They would limit the amount of useful colors in the shared palette.
+
+
 ### The actual conversion
 * Start ZT Studio and hit the Batch conversion-button. 
 * Pick from .PNG to ZT1 Graphics. 
