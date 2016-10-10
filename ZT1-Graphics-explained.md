@@ -45,6 +45,6 @@ To check:
 # Interesting graphics for testing
 * **animals / dolphin's ssurfswi**: Marine Mania's compressed format for shadows. No ZTAF-bytes.
 * **objects / bamboo**: basic. 1 frame. No ZTAF-bytes.
-* **objects / cinema**: Dinosaur Digs. The *used* animation's SW-view comes to 250kb. It's most likely the graphic which contains the largest number of pixels which need to be drawn. (*verification needed*). ZTAF-bytes.
+* **objects / cinema**: Dinosaur Digs. The *used* animation's SW-view comes to 250kb. It's most likely the graphic which contains the largest number of pixels which need to be drawn. (*verification needed*). The *idle* animation contains 1 frame and a background frame. It's different from the Restaurant: the frame renders some additional elements on the background frame. Again, it doesn't seem to be necessary to split this up. ZTAF-bytes.
 * **objects / showbuoy**: Marine Mania. Largest width in game, but doesn't require a lot of pixels to be drawn. No ZTAF-bytes. Despite being animated.
 * **objects / restrant**: the original Restaurant. Likely one of the earliest ingame graphics. ZTAF-bytes. The *used* animation contains a background frame, everything else is rendered on top. However, the *idle* animation is also fascinating. It applies the same principle, to no visible use. An empty frame (no width, height, offsets) is rendered on top of the background frame. 
