@@ -48,7 +48,9 @@ To check:
 * **objects / cinema**: Dinosaur Digs. The *used* animation's SW-view comes to 250kb. It's most likely the graphic which contains the largest number of pixels which need to be drawn. (*verification needed*). The *idle* animation contains 1 frame and a background frame. It's different from the Restaurant: the frame renders some additional elements on the background frame. Again, it doesn't seem to be necessary to split this up. ZTAF-bytes.
 * **objects / showbuoy**: Marine Mania. Largest width in game, but doesn't require a lot of pixels to be drawn. No ZTAF-bytes. Despite being animated.
 * **objects / restrant**: the original Restaurant. Likely one of the earliest ingame graphics. ZTAF-bytes. The *used* animation contains a background frame, everything else is rendered on top. However, the *idle* animation is also fascinating. It applies the same principle, to no visible use. An empty frame (no width, height, offsets) is rendered on top of the background frame. 
-* **objects / testbox**: Marine Mania. Why not use Blue Fang's test object? It should make the entire red grid/tile invisible.
+* **objects / testbox**: Marine Mania. Why not use Blue Fang's test object? It should make the entire red grid/tile invisible. 
+
+* combination of **animals/orngutan/m/rpgeton , rpgetoff, rpangle, rpswing** and **objects/asirope/used** animations. Load the animal animation, and open the asirope's used animation as background. Great thinking on Blue Fang's part!
 
 Furthermore, ZT Studio should be able to generate the exact same hex when you first convert ZT1 Graphics to PNG images, and then convert PNG images to ZT1 Graphics. The only difference you might have, should be the so called *mystery bytes* which we haven't deciphered yet. Main condition: leave the .pal files where you'd expect them. Otherwise ZT Studio will generate it's own color palette and the order/indexes of the colors might be slightly different. 
 
