@@ -52,7 +52,7 @@ To check:
 
 * combination of **animals/orngutan/m/rpgeton , rpgetoff, rpangle, rpswing** and **objects/asirope/used** animations (Endangered Species / Complete Collection). Load the animal animation, and open the asirope's used animation as background. Great thinking on Blue Fang's part!
 
-Furthermore, ZT Studio should be able to generate the exact same hex when you first convert ZT1 Graphics to PNG images, and then convert PNG images to ZT1 Graphics. The only difference you might have, should be the so called *mystery bytes* which we haven't deciphered yet. Main condition: leave the .pal files where you'd expect them. Otherwise ZT Studio will generate it's own color palette and the order/indexes of the colors might be slightly different. 
+Furthermore, ZT Studio should be able to generate the exact same hex when you first convert ZT1 Graphics to PNG images, and then convert PNG images to ZT1 Graphics. The only difference you might have, should be the so called *mystery bytes* which we haven't deciphered yet. Main condition: leave the .pal files where you'd expect them. Otherwise ZT Studio will generate it's own color palette and the order/indexes of the colors might be slightly different. Tested with Bamboo.
 
 For the Restaurant's *used* animation, safe for the speed of the animation and the mystery bytes, the only difference was a few bytes. It seems a color is used twice in the color palette. It seems the original Restaurant's graphics refer to the second index of the color in restrant.pal while ZT Studio uses the first one to be found. Since the Restaurant has a very rare case in its *idle* animation (see above), it will fail!
 
