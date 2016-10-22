@@ -21,7 +21,6 @@ ZT Studio is a tool for viewing/manipulating the original Zoo Tycoon game and it
 
 
 ## To-do
-* better document/comment code, clean up code, remove debug stuff. Overhaul code, it's not my best work since it was a lot of trial and error and there was no overhaul yet.
 * feature to optimize/compress graphics (use background frame, remove APE junk bytes)
 * figure out the purpose of the last 2 unknown bytes
 
@@ -29,6 +28,7 @@ ZT Studio is a tool for viewing/manipulating the original Zoo Tycoon game and it
  
 ## Not in the scope
 * configuration editing of .ai, .cfg, .uca, .ucs, ....-files. The game is simply not popular enough anymore to put extra effort in it. And quite a few things have never been probably figured out anyway.
+* graphic manipulations. ZTStudio is NOT a paint program.
 
 # History
 There was an official editor for objects and animals called **APE**. It was capable of creating/copying the configuration and graphics of existing animals/objects, so users could create new content. Some users improved APE to support the expansion packs. While APE has its merits, it also had severe shortcomings when it comes to the graphical side. It also generates ZT1 Graphics with a lot of redundant bytes. As for the configuration, the settings of the original animal were copied, but APE made a mess of it.
