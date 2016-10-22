@@ -8,15 +8,15 @@ ZT Studio is a tool for viewing/manipulating the original Zoo Tycoon game and it
 
 
 ## Most important features
-* read all possible ZT1 Graphic formats (there are a few variations, we'll document them).
+* read all possible ZT1 Graphic formats (there are a few variations, we'll document them, we're the first and only tool for ZT1 to support them all at this point!).
 * write ZT1 Graphics (traditional formats only for now)
 * import from or export to a folder of .PNG-images (frame per frame OR **in batch**!) ( ZT1 Graphic <=> .PNG files )
-* the only tool to support all identified ZT1 Graphic formats (see Wiki page)
 * preview all graphics, including a way to preview variations (eg. when you can choose the color of the roof in the game) and adding a background graphic (eg to see the Orang Utan's play animation combined with the actual toy)
 * rotation fixing (move graphic up, down, left, right) - immediately applied to all frames in a view, unless explicitly set otherwise
 * reorder color palettes (necessary to create color customizable items, e.g. roof) or change a color in the palette
 * import/export color palettes to .PNG, export color palettes to .GPL (GIMP Palette)
 * share color palettes among files (in batch conversions)
+* batch rotation fixing (all frames in the view or in the animation)
 * create .ani file
 
 
