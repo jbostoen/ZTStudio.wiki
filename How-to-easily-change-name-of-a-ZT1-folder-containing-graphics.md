@@ -13,5 +13,5 @@ Use ZT Studio's powerful batch conversion.
 
 ***
 
-No need to mess around with a hex editor like in the old days.
+No need to mess around with a hex editor like in the old days. 
 ZT Studio will do the job for you. Sit back and relax - it can take a while.
