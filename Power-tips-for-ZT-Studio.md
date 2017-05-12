@@ -4,6 +4,17 @@
 * Right click the move-buttons. Rather than move 1 pixel, they will move 16 pixels at once (half a square).
 
 # ZT1 <=> PNG: which option to pick?
-* keep canvas size: we recommend this. From ZT1 to PNG, this is the fastest option. It's easy to render the animation in other programs with this option.
-* crop to largest relevant width/height in this graphic. This is the slowest option for ZT1 to PNG. For PNG to ZT1, it's the middle ground. It also still offers the benefit of having a nice animation in other programs.
-* crop to relevant pixels of this frame. Will be fastest for PNG to ZT1 if you decide to reimport.
+
+**keep canvas size:** 
+- fastest option when converting from ZT1 to PNG.
+- slowest option when converting from PNG to ZT1.
+- easy to put the rendered .PNG-files in most graphic programs and combine the frames into an animation.
+- on re-import from PNG to ZT1, rotation/offset is fine or can easily be adjusted in batch.
+
+**crop to largest relevant width/height in this graphic:** 
+- slowest option when converting from ZT1 to PNG.
+- on re-import from PNG to ZT1, rotation/offset is fine or can easily be adjusted in batch.
+ 
+**crop to relevant pixels of this frame:**
+- fastest option when converting from PNG to ZT1.
+- on re-import from PNG to ZT1, rotation/offset might need to be adjusted frame by frame.
