@@ -5,5 +5,5 @@
 
 # ZT1 <=> PNG: which option to pick?
 * keep canvas size: we recommend this. From ZT1 to PNG, this is the fastest option. It's easy to render the animation in other programs with this option.
-* crop to largest relevant width/height in this graphic. 
+* crop to largest relevant width/height in this graphic. This is the slowest option for ZT1 to PNG. For PNG to ZT1, it's the middle ground. It also still offers the benefit of having a nice animation in other programs.
 * crop to relevant pixels of this frame. Will be fastest for PNG to ZT1 if you decide to reimport.
