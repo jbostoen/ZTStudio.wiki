@@ -36,6 +36,7 @@ Examples (you could easily just leave a GIMP Color palette/.gpl instead of a ZT1
 
 If a folder only contains 1 graphic (such as an icon), the shared palette is ignored. This is done because an icon might include background colors which aren't used anywhere else. They would limit the amount of useful colors in the shared palette.
 
+Deeper level color palettes take priority and are applied to all graphics in the same directory and below.
 
 ### The actual conversion
 * Start ZT Studio and hit the Batch conversion-button. 
