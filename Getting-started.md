@@ -5,5 +5,5 @@
 
 
 You do need one of the following .NET Frameworks : 4.5 , 4.6 or 4.7 .
-In Windows 10, this is usually installed by default. No action needed.
-In Windows 7 and 8, you might need to download and install this from Microsoft.
+* Windows 10: the framework is usually installed by default. No action needed.
+* Windows 7 and 8: you might need to download and install this from Microsoft.
