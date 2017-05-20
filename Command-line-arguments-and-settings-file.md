@@ -7,7 +7,8 @@ There are two types of arguments.
 The structure is based on _settings.cfg_ . 
 
 The argument is simply:  
-/iniSection.iniKey=newValue . Example: /paths.root="C:\Users\admin\Documents\ZTProjects".  
+/iniSection.iniKey=newValue .  
+Example: /paths.root="C:\Users\admin\Documents\ZTProjects".  
 Nearly every setting - except for recent files/paths - is supported.
 
 **actions**:
