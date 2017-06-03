@@ -50,7 +50,7 @@ To check:
 * **objects / restrant**: the original Restaurant. Likely one of the earliest ingame graphics. ZTAF-bytes. The *used* animation contains a background frame, everything else is rendered on top. However, the *idle* animation is also fascinating. It applies the same principle, to no visible use. An empty frame (no width, height, offsets) is rendered on top of the background frame. 
 * **objects / testbox**: Marine Mania. Why not use Blue Fang's test object? It should make the entire red grid/tile invisible. 
 
-* combination of **animals/orngutan/m/rpgeton , rpgetoff, rpangle, rpswing** and **objects/asirope/used** animations (Endangered Species / Complete Collection). Load the animal animation, and open the asirope's used animation as background. Great thinking on Blue Fang's part!
+* combination of **animals/orngutan/m/rpgeton , rpgetoff, rpdangle, rpswing** and **objects/asirope/used** animations (Endangered Species / Complete Collection). Load the animal animation, and open the asirope's used animation as background. Great thinking on Blue Fang's part!
 
 Furthermore, ZT Studio should be able to generate the exact same hex when you first convert ZT1 Graphics to PNG images, and then convert PNG images to ZT1 Graphics. The only difference you might have, should be the so called *mystery bytes* which we haven't deciphered yet. Main condition: leave the **original .pal files** where you'd expect them. Otherwise ZT Studio will generate a new color palette and the order/indexes of the colors might be slightly different. Tested with Bamboo.
 
