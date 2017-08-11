@@ -10,6 +10,8 @@ Now, for recolors of animations, you could simply:
 * now import the recolored palette in ZT Studio
 * save/overwrite as .PAL. 
 
+**Warning:** keep your transparent color the same.
+
 Done. Except for the icons and plaque, you wouldn't even need to mess around with the graphics - if your tiger is the same size obviously. Or maybe one last manual color change might be needed: shadows should still be black.
 
 It's a deliberate choice to NOT include any graphic manipulation (resizing, recoloring etc) in ZT Studio, but only the core: save/view/load the file formats and adjust offsets.
