@@ -13,9 +13,8 @@ Now, for recolors of animations, you could simply:
 
 Done. Except for the icons and plaque, you wouldn't even need to mess around with the graphics - if your tiger is the same size obviously. Or maybe one last manual color change might be needed: shadows should still be black.
 
-It's a deliberate choice to NOT include any graphic manipulation (resizing, recoloring etc) in ZT Studio, but only the core: save/view/load the file formats and adjust offsets.
 
--
+***
 
-Still using the original graphics? If so, use our guide: How to easily change name of a ZT1 folder containing graphics 
+Still using the original name of the object? If so, use our guide: How to easily change name of a ZT1 folder containing graphics 
 
