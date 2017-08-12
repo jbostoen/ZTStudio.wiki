@@ -15,4 +15,7 @@ Done. Except for the icons and plaque, you wouldn't even need to mess around wit
 
 It's a deliberate choice to NOT include any graphic manipulation (resizing, recoloring etc) in ZT Studio, but only the core: save/view/load the file formats and adjust offsets.
 
+-
+
+Still using the original graphics? If so, use our guide: How to easily change name of a ZT1 folder containing graphics 
 
