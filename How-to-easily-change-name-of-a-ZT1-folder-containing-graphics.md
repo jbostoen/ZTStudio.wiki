@@ -7,7 +7,10 @@ Use ZT Studio's powerful batch conversion.
 * Follow the ZT1 convention: maximum 8 characters [alphanumeric only, no spaces etc]. 
 * Avoid conflicts with official content and custom content by others  
 
-**3. Convert all PNG files back to ZT1**
+**3. Rename necessary files**
+* If you see a palette with the same name of the original folder (e.g. 'restrant'), rename your .pal file as well.
+
+**4. Convert all PNG files back to ZT1**
 * do make sure to auto-generate the .ani-files
 
 
