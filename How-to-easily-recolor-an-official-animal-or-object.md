@@ -3,7 +3,7 @@ This is only meant as a short tutorial for 99% of the original animals/objects (
 Previously you'd have to either recolor the actual images to get a proper color palette at the very end or perform some magic similar to the method I described to create such a shared color palette - and then the biggest trick was to make sure you kept the original order of the colors.
 
 Now, for recolors of animations, you could simply:
-* open for example animals/tiger/tiger.pal  (obviously you'd take animals/ABCD1234/tiger.pal or whatever the ID/shortname of your new animal is) in ZT Studio.
+* open up an animation of the original animal (example tiger), so you get for example animals/tiger/tiger.pal  (obviously you'd take animals/ABCD1234/tiger.pal or whatever the ID/shortname of your new animal is) in ZT Studio.
 * save the palette as a .PNG-file containing all the colors
 * load it in your favorite graphic manipulation program (GIMP, Paint.NET, whatever)
 * adjust the color balances like you'd normally do, save the .PNG
