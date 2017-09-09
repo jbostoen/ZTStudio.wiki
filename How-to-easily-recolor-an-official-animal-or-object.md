@@ -4,7 +4,7 @@ Previously you'd have to either recolor all the actual images to get a proper co
 
 Start from the original animal game files, not from what APE generated.
 
-In your case:
+
 
 **Prepare**
 - always copy the original files (for example, all files from T-Rex), keep the naming first.
@@ -15,7 +15,6 @@ In your case:
 - open any animation now from trex
 - on the right side of the main window, right click the color palette, choose to export it (to .PNG for instance)
 - recolor the palette in any program you'd like
-
 - very important step: go to Settings -> Palette tab -> make sure ZT Studio is forced to add all colors (even duplicates)
 - on the right side of the main window, right click the color palette and choose import from PNG
 - see if your T-rex looks nice enough or repeat the recolor-steps.
