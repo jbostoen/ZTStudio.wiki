@@ -1,20 +1,44 @@
 This is only meant as a short tutorial for 99% of the original animals/objects (I vaguely remember a few exceptions).
 
-Previously you'd have to either recolor the actual images to get a proper color palette at the very end or perform some magic similar to the method I described to create such a shared color palette - and then the biggest trick was to make sure you kept the original order of the colors.
+Previously you'd have to either recolor all the actual images to get a proper color palette at the very end or perform some magic similar to the method I described to create such a shared color palette - and then the biggest trick was to make sure you kept the original order of the colors.
 
-Now, for recolors of animations, you could simply:
-* open up an animation of the original animal (example tiger), so you get for example animals/tiger/tiger.pal  (obviously you'd take animals/ABCD1234/tiger.pal or whatever the ID/shortname of your new animal is) in ZT Studio.
-* save the palette as a .PNG-file containing all the colors
-* load it in your favorite graphic manipulation program (GIMP, Paint.NET, whatever)
-* adjust the color balances like you'd normally do, save the .PNG
-* very important step: go to Settings -> Palette tab -> make sure ZT Studio is forced to add all colors (even duplicats).
-* now import the recolored palette in ZT Studio
-* save/overwrite as .PAL. 
+Start from the original animal game files, not from what APE generated.
 
-Done. Except for the icons and plaque, you wouldn't even need to mess around with the graphics - if your tiger is the same size obviously. Or maybe one last manual color change might be needed: shadows should still be black.
+In your case:
+
+**Prepare**
+- always copy the original files (for example, all files from T-Rex), keep the naming first.
+- now you have for instance c:\temp\animals\trex (or something like that), which contains all original .pal files and icons and animations
 
 
-***
+**Recolor**
+- open any animation now from trex
+- on the right side of the main window, right click the color palette, choose to export it (to .PNG for instance)
+- recolor the palette in any program you'd like
 
-Still using the original name of the object? If so, use our guide: How to easily change name of a ZT1 folder containing graphics 
+- very important step: go to Settings -> Palette tab -> make sure ZT Studio is forced to add all colors (even duplicates)
+- on the right side of the main window, right click the color palette and choose import from PNG
+- see if your T-rex looks nice enough or repeat the recolor-steps.
+
+Bonus tip: make sure real/complete black stays black (= shadow for the animal)
+
+**Rename (to unique name)**
+- use ZT Studio to convert all files from ZT1 to .PNG (batch conversion)
+- now rename your folder and trex.pal to for example mytrex and mytrex.pal
+- use ZT Studio to convert all files from .PNG to ZT1 (batch conversion)
+
+
+Why? This allows you to not have single .pal-files for each single view in each single animation (= the crappy APE way)
+But, why? Having one color palette allows you to simply recolor this; and all animations will be recolored at once.
+
+**What's left?**
+In most (all?) cases, icons and plaques use a separate color palette file. Adjust that graphic manually, recoloring is a bad idea here because these color palettes also contain the background of the icon.
+
+
+**Configuration**
+Again, I never use APE because it generates utter crap. I always start from the original .AI-file from the animal.
+But if you really want to, I think it's safe now to use APE to adjust those settings, as long as you don't do any more graphic manipulations.
+
+
+
 
