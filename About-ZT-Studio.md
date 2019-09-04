@@ -2,7 +2,7 @@
 
 # What is ZT Studio?
 
-ZT Studio is a tool for viewing/manipulating the original Zoo Tycoon game and its expensions (Dinosaur Digs + Marine Mania + nearly all official bonus content = Complete Collection), as well as creating images from scratch.
+ZT Studio is a graphical tool for viewing/manipulating the original Zoo Tycoon game and its expensions (Dinosaur Digs + Marine Mania + nearly all official bonus content = Complete Collection), as well as creating images from scratch.
 
 # Scope of this project
 
@@ -27,6 +27,23 @@ ZT Studio is a tool for viewing/manipulating the original Zoo Tycoon game and it
 ## Not in the scope
 * configuration editing of .ai, .cfg, .uca, .ucs, ....-files. The game is simply not popular enough anymore to put extra effort in it. And quite a few things have never been probably figured out anyway.
 * graphic manipulations. ZTStudio is NOT a paint program.
+
+
+# Support
+There is no support for this program. Bug reports, feature requests or pull requests may be processed at some point; but it's not guaranteed at all.
+
+* [Report issues/request features](https://github.com/jbostoen/ZTStudio/issues)
+* Be as detailed as possible when reporting bugs; preferably include the files causing the problem you’re experiencing.
+
+
+# Credits
+
+Please credit in this order:
+* **MadScientist** for figuring out most of the common ZT1 graphic format
+* **Jay** for some additional info on the ZT1 graphic format
+* **Jeffrey Bostoen** for creating ZT Studio, documentation, figuring out how the background frame and MM shadow format works
+* **Vondell** for providing demo/test graphics
+* **HENDRIX** for some contributions to the source code
 
 
 # History
@@ -55,5 +72,11 @@ Meeting a designer (**Vondell**) who also looked back at ZT1 and who wanted to c
 Some first results:
 * Umbrella Table with a roof where you choose the 2 colors
 * Red Panda (designed by Vondell)
+
+
+## License
+https://www.gnu.org/licenses/gpl-3.0.en.html
+Copyright (C) 2015 Jeffrey Bostoen
+
 
  
