@@ -20,6 +20,7 @@ Version 1.0
   * Added right click option to Save as button. 
     * Quickly saves to last known filename, rather than showing a dialog.
   * Some information now appears in the status bar rather than as a message box.
+  * Cleaner UI in Settings; more help on mouse hover
   * Added a lot more code documentation.
   * Added tracing information
 
