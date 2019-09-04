@@ -1,3 +1,6 @@
 Welcome to the ZTStudio wiki!
 
-Since GitHub screws this up every so often, please just have a look at the topics (pages) on your right.
+
+# About the program
+* [About ZT Studio](About-ZT-Studio)
+* [Changelog](Changelog)
