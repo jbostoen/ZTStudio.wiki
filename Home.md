@@ -1,5 +1,8 @@
 Welcome to the ZTStudio wiki!
 
+
+![Main window (6th of September, 2019](screenshots/ZTStudio_main_20190906.png)
+
 # About the program
 * [About ZT Studio](About-ZT-Studio)
 * [Changelog](Changelog)
