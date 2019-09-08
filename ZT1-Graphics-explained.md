@@ -138,7 +138,7 @@ Simply put: a color palette is an overview, which lists all unique colors used i
     * The alpha level is typically FF. Only the first color **might** have a transparency byte of 00.
 	* Tools like APE and ZOOT (?) typically always create a palette with 255 colors (+1 transparent color), even if the graphic doesn't have 255 unique colors.
 
-# Explanation of the ZT1 Graphic format
+## Explanation of the ZT1 Graphic format
 Technical limitations have been listed, but it's mostly based on theory. They have not been verified!
 
 * **Optional: first 9 bytes, which define the file type**
