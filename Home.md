@@ -1,7 +1,7 @@
 Welcome to the ZTStudio wiki!
 
 
-![Main window (6th of September, 2019](screenshots/ZTStudio_main_20190906.png)
+![Main window (6th of September, 2019)](screenshots/ZTStudio_main_20190906.png)
 
 # About the program
 * [About ZT Studio](About-ZT-Studio)
@@ -28,4 +28,3 @@ There is no support for this program. Bug reports, feature requests or pull requ
 
 # Other interesting info
 * [ZT1 Sprites Script by Hendrix](https://github.com/HENDRIX-ZT2/ZT1-Sprites)
-
