@@ -63,11 +63,12 @@ For ZT Studio, the palette should have the name of the folder it's located in.
 
 Example with a .pal file (.png or .gpl will work the same way):
 
-| **Filename**                      | **What happens**                                                                                         |
-| --------------------------------- | ----------------                                                                                         |
-| **animals/redpanda/m/m.pal**      | ZT Studio will use this palette for all male animations (e.g. animations/redpanda/m/eat/NE, NW, SE, SW). |
-| **animals/redpanda/redpanda.pal** | ZT Studio will use this palette for all animations (also for female and/or young versions).              |
-| **objects/myobj/myobj.pal**       | ZT Studio will use this palette for all animations NE, NW, SE, SW).                                      |
+| **Filename**                      | **ZT Studio will use the palette for ...**                           |
+| --------------------------------- | -------------------------------------------------------------------- |
+| **animals/redpanda/m/m.pal**      | all male animations (e.g. animations/redpanda/m/eat/NE, NW, SE, SW). |
+| **animals/redpanda/redpanda.pal** | all animations (also for female and/or young versions).              |
+| **objects/myobj/myobj.pal**       | all animations (NE, NW, SE, SW).                                     |
+| **objects/myobj/used/myobj.pal**  | all 'used' animations (NE, NW, SE, SW).                              |
 
 Hint: if both **animals/redpanda/m/m.pal** and **animals/redpanda/redpanda.pal** are available, the male animations will use m.pal; while female and/or young versions would use redpanda.pal
 
