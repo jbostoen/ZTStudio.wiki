@@ -76,6 +76,7 @@ Summary:
 * If a folder only contains 1 graphic (such as an icon), the shared palette is ignored. 
   * This is done because an icon or plaque might include background colors which aren't used anywhere else. They would limit the amount of useful colors in the shared palette.
 
+* [How to create a color palette to share with several graphics (views, animations) using GIMP](How-to-create-a-color-palette-to-share-with-several-graphics-(views,-animations)-using-GIMP)
 
 ### Start the conversion
 * Start ZT Studio

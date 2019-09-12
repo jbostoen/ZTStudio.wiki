@@ -15,7 +15,11 @@ Welcome to the ZTStudio wiki!
 
 # How-to's
 Some more detailed information on features
+* [How to batch fix offsets](How-to-batch-fix-offsets) (a.k.a. "rotation fixing")
+* [How to change name of a ZT1 folder containing graphics](How-to-change-name-of-a-ZT1-folder-containing-graphics)
 * [How to convert .PNG images to ZT1 Graphics in batch](How-to-convert-.PNG-images-to-ZT1-Graphics-in-batch)
+  * [How to create a color palette to share with several graphics (views, animations) using GIMP](How-to-create-a-color-palette-to-share-with-several-graphics-(views,-animations)-using-GIMP)
+* [How to recolor an official animal or object](How-to-recolor-an-official-animal-or-object)
 
 # Technical information
 * [ZT1 Graphics Explained](ZT1-Graphics-Explained)
