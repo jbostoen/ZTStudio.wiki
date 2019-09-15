@@ -241,3 +241,43 @@ Sometimes, there seem to be random bytes at the end of the file which are useles
 They are ignored by the game, because the actual relevant pixels were defined earlier on.
 APE usually adds these kind of junk bytes to the end of files.
 
+## Explanation of .ani files
+**.ani** stands for animation. It is a file that can be opened with any text editor (recommendation: NotePad++)
+
+It's another file which looks a lot like an .INI-file.
+An example for the used animation of the Restaurant:
+
+```
+[animation]
+dir0 = objects
+dir1 = restrant
+dir2 = used
+animation = NE
+animation = SE
+animation = SW
+animation = NW
+x0 = -138
+y0 = -176
+x1 = 138
+y1 = 72
+```
+
+* It starts with a section named **animation**.
+* The section contains **multiple keys**.
+  * it starts with listing the relative path to this file. Each directory in this path get its own line. It's numbered, starting from 0: dir0, dir1, dir2, ... 
+  * animation: 
+    * There is a line for each view of this graphic. Their directions are listed in order.
+	* For icons and plaques, there is only one view; so coordinates only refer to that one view.
+	* Commonly:
+	  * 1 ZT1 Graphic, for instance all sorts of icons, plaques: N
+	  * 4 ZT1 Graphics, usually non-moving objects: NE, SE, SW, NW
+	  * 5 ZT1 Graphics, usually moving objects: N, NE, E, SE, S
+	  * 20 ZT1 Graphics, usually paths: 1, 2, 3, ... , 20
+  * offsets: basically defining the canvas.
+    * x1 = x0 + image width
+	* y1 = y0 + image height
+	* For icons and plaques, there is only one graphic, so it's easy to see where offsets come from.
+	* For other animations with multiple views (perhaps with multiple frames), it's unknown where the offsets come from. 
+	  * It is possible (likely?) that the game completely ignores the offsets in the .ani file
+	  * ZT Studio generates these coordinates by going over all frames and picking the most top left and bottom right pixel found in the frame(s) of all views.
+	  
