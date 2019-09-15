@@ -276,8 +276,9 @@ y1 = 72
   * offsets: basically defining the canvas.
     * x1 = x0 + image width
 	* y1 = y0 + image height
-	* For icons and plaques, there is only one graphic, so it's easy to see where offsets come from.
-	* For other animations with multiple views (perhaps with multiple frames), it's unknown where the offsets come from. 
-	  * It is possible (likely?) that the game completely ignores the offsets in the .ani file
-	  * ZT Studio generates these coordinates by going over all frames and picking the most top left and bottom right pixel found in the frame(s) of all views.
+	* But what determines x0 and y0?
+	  * For icons and plaques, there is only one graphic, so it's easy to see where offsets come from.
+	  * For other animations with multiple views (perhaps with multiple frames), it's unknown where the offsets come from. 
+	    * It is possible (likely?) that the game completely ignores the offsets in the .ani file
+	    * ZT Studio generates these coordinates by going over all frames and picking the most top left and bottom right pixel found in the frame(s) of all views.
 	  
