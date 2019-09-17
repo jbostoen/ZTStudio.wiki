@@ -98,9 +98,14 @@ Here's a short list of graphics which are interesting to study. This repository 
   * Found in Marine Mania. 
   * No ZTAF bytes.
   * 1 frame.
-  * Why not use Blue Fang's test object? It should make the entire grid/tile invisible. 
+  * Why not use Blue Fang's test object? It should make the entire grid/tile invisible.
 
-* combination of **animals/orngutan/m/rpgeton , rpgetoff, rpdangle, rpswing** and **objects/asirope/used** animations (Endangered Species / Complete Collection). Load the animal animation, and open the asirope's used animation as background.
+* objects/swnglog
+  * one of the first animal toys. Since Elephant is shown in "used" animation, this is an exclusive toy for the Elephant. Remarkably it's only 2x2 (footprint, so 1 square) and has no shadow.
+* combination of **animals/orngutan/m/rpgeton , rpgetoff, rpdangle, rpswing** and **objects/asirope/used** animations (Endangered Species / Complete Collection).
+  * animal and toy form a combined animation (some ropes are in the Orang Utan's animations)
+* combination of **objects/dinoputt** and **guests/man/puttentr, puttexit, puttwin, puttlose** (or woman)
+  * guest and building form a combined animation (some parts of the dinosaur are in the guest animations)
 
 ## Limitations
 
@@ -116,6 +121,7 @@ To check:
 * other limits?
 
 ## Some notes
+
 * A single **byte** can have values ranging from 0000 0000 to 1111 1111 in binary form, which can be more conveniently represented as **00 to FF in hexadecimal**.
 
 * In its most common usage, endianness indicates the ordering of bytes within a multi-byte number. 
@@ -130,6 +136,7 @@ To check:
 * [TechnoSoft - The negative numbers representation in hex](http://www.technosoft.ro/KB/index.php?/article/AA-15440/0/The-negative-numbers-representation-in-hex.html)
   
 ## Explanation of color palettes
+
 Simply put: a color palette is an overview, which lists all unique colors used in one or more graphics.
 
 * First 4 bytes tell how many colors the palette contains. The format of these files is in Little Endian though, which means bytes needs to be reversed.
@@ -242,6 +249,7 @@ They are ignored by the game, because the actual relevant pixels were defined ea
 APE usually adds these kind of junk bytes to the end of files.
 
 ## Explanation of .ani files
+
 **.ani** stands for animation. It is a file that can be opened with any text editor (recommendation: NotePad++)
 
 It's another file which looks a lot like an .INI-file.
