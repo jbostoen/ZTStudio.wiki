@@ -13,6 +13,11 @@ Version 1.0
   * Now automatically detects 'background frame' on loading graphics
   * More intelligent loading of color palettes (no more reloading if same as previous graphic)
   * Minor UI fixes
+  * Faster method of handling bitmaps (GetPixel() and SetPixel())
+  
+* Fixes
+  * Preview not re-rendered when replacing an existing frame with a PNG image
+  
 
 # Build 2019.08.09:
 * Requirements
